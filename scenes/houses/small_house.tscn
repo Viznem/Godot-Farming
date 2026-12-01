@@ -1,0 +1,20 @@
+[gd_scene format=4 uid="uid://chcr82uwkd1xc"]
+
+[ext_resource type="TileSet" uid="uid://dmdnbq10qfa03" path="res://Tilesets/house_tile_set.tres" id="1_jp7p4"]
+
+[node name="SmallHouse" type="Node2D" unique_id=522375405]
+
+[node name="HouseTilemap" type="Node2D" parent="." unique_id=645814283]
+
+[node name="Floor" type="TileMapLayer" parent="HouseTilemap" unique_id=1558289192]
+tile_map_data = PackedByteArray("AAAAAP3/AAABAAEAAAAAAP7/AAABAAEAAAABAP7/AAABAAEAAAABAP3/AAABAAEAAAACAP3/AAABAAEAAAACAP7/AAABAAEAAAADAP7/AAABAAEAAAADAP3/AAABAAEAAAADAPz/AAABAAEAAAACAPz/AAABAAEAAAABAPz/AAABAAEAAAAAAPz/AAABAAEAAAA=")
+tile_set = ExtResource("1_jp7p4")
+
+[node name="Walls" type="TileMapLayer" parent="HouseTilemap" unique_id=2130537312]
+tile_map_data = PackedByteArray("AAD///v/AAAAAAAAAAD///z/AAAAAAEAAAD///3/AAAAAAEAAAD///7/AAAAAAIAAAAEAPv/AAACAAAAAAAEAPz/AAACAAEAAAAEAP3/AAACAAEAAAAEAP7/AAACAAIAAAAAAP7/AAABAAIAAAABAP7/AAADAAIAAAACAP7/AAABAAIAAAAAAPv/AAABAAAAAAABAPv/AAABAAAAAAACAPv/AAADAAIAAAADAPv/AAABAAAAAAADAP7/AgAAAAAAAQA=")
+tile_set = ExtResource("1_jp7p4")
+
+[node name="Furniture" type="TileMapLayer" parent="HouseTilemap" unique_id=1158248434]
+position = Vector2(2, 0)
+tile_map_data = PackedByteArray("AAAAAPz/AQABAAEAAAAAAPv/AQAHAAMAAAADAPz/AQAFAAIAAAACAPz/AQADAAMAAAA=")
+tile_set = ExtResource("1_jp7p4")

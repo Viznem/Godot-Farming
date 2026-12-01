@@ -4,6 +4,11 @@
 [ext_resource type="Texture2D" uid="uid://dbe6e1clnsqia" path="res://assets/game/tilesets/grass.png" id="2_cbdxd"]
 [ext_resource type="Texture2D" uid="uid://c08ahinfi0elj" path="res://assets/game/tilesets/tilled_dirt_wide.png" id="3_hu6sp"]
 [ext_resource type="Texture2D" uid="uid://gf5qmvx10yyb" path="res://assets/game/objects/basic_grass_biom_things.png" id="4_xwv23"]
+[ext_resource type="PackedScene" uid="uid://dh67kjam56fd7" path="res://scenes/houses/large_house.tscn" id="5_0b0mn"]
+[ext_resource type="PackedScene" uid="uid://cabe26swaoqox" path="res://scenes/houses/medium_house.tscn" id="5_ow828"]
+[ext_resource type="PackedScene" uid="uid://chcr82uwkd1xc" path="res://scenes/houses/small_house.tscn" id="7_4agr7"]
+[ext_resource type="PackedScene" uid="uid://d4ncnu5hwsden" path="res://scenes/objects/trees/small_tree.tscn" id="8_4agr7"]
+[ext_resource type="PackedScene" uid="uid://mc5h6rlmvilh" path="res://scenes/objects/trees/large_tree.tscn" id="9_mt8is"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cbdxd"]
 texture = ExtResource("1_m70i2")
@@ -473,6 +478,13 @@ texture = ExtResource("4_xwv23")
 3:0/size_in_atlas = Vector2i(2, 2)
 3:0/0 = 0
 
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_pi5w0"]
+scenes/1/scene = ExtResource("5_ow828")
+scenes/2/scene = ExtResource("5_0b0mn")
+scenes/3/scene = ExtResource("7_4agr7")
+scenes/4/scene = ExtResource("8_4agr7")
+scenes/5/scene = ExtResource("9_mt8is")
+
 [resource]
 terrain_set_0/mode = 0
 terrain_set_0/terrain_0/name = "Grass Terrain"
@@ -483,3 +495,4 @@ sources/0 = SubResource("TileSetAtlasSource_cbdxd")
 sources/1 = SubResource("TileSetAtlasSource_hu6sp")
 sources/2 = SubResource("TileSetAtlasSource_xwv23")
 sources/3 = SubResource("TileSetAtlasSource_0b0mn")
+sources/4 = SubResource("TileSetScenesCollectionSource_pi5w0")
